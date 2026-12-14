@@ -1,0 +1,2891 @@
+{
+ "type": "FeatureCollection",
+ "about": "Ground of Agincourt, 25 October 1415: woods, closes, villages, roads, positions, camps and ground of 1415, lon/lat (WGS84). Hand-made from the sources named in each feature; see research/notes/topography.md. certainty: sure | fair | guess | estimate (estimate = drawn by reasoning, not read off a source).",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "wood-azincourt-1415",
+    "kind": "woods",
+    "name": "Wood of Azincourt (the closes, orchards and wood round the village and castle)",
+    "certainty": "estimate",
+    "source": "Etat-major 1820-66 closes of Azincourt (BD CARTO Etat-major c_1_1_ocs_ancien.586825, theme EM7.1EM6.1), tail extended ~60 m SE down the head of le Morival; Le Fevre i ch. LXXI p. 252 (\"deux petis bois, l'un serant a Agincourt\"), Gesta p. 53 (\"nemoribus quae erant ad utrumque latus exercituum\"), Wylie ii p. 131 and n. 4 (each village in a small thick wood; Woodford 1818)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.12624,
+       50.46674
+      ],
+      [
+       2.1273,
+       50.46634
+      ],
+      [
+       2.12681,
+       50.46571
+      ],
+      [
+       2.12842,
+       50.46528
+      ],
+      [
+       2.12851,
+       50.46455
+      ],
+      [
+       2.12933,
+       50.46457
+      ],
+      [
+       2.12917,
+       50.46526
+      ],
+      [
+       2.13109,
+       50.46521
+      ],
+      [
+       2.13159,
+       50.46481
+      ],
+      [
+       2.13339,
+       50.46617
+      ],
+      [
+       2.13505,
+       50.46546
+      ],
+      [
+       2.13323,
+       50.46411
+      ],
+      [
+       2.13366,
+       50.46211
+      ],
+      [
+       2.13582,
+       50.46142
+      ],
+      [
+       2.13494,
+       50.46052
+      ],
+      [
+       2.1378,
+       50.45904
+      ],
+      [
+       2.13697,
+       50.45868
+      ],
+      [
+       2.13759,
+       50.45788
+      ],
+      [
+       2.1379,
+       50.4566
+      ],
+      [
+       2.1383,
+       50.4558
+      ],
+      [
+       2.137,
+       50.4553
+      ],
+      [
+       2.1356,
+       50.4558
+      ],
+      [
+       2.13447,
+       50.45771
+      ],
+      [
+       2.13371,
+       50.45738
+      ],
+      [
+       2.13181,
+       50.45853
+      ],
+      [
+       2.13046,
+       50.45812
+      ],
+      [
+       2.12946,
+       50.45899
+      ],
+      [
+       2.12855,
+       50.46023
+      ],
+      [
+       2.12689,
+       50.45963
+      ],
+      [
+       2.12695,
+       50.46074
+      ],
+      [
+       2.12495,
+       50.46026
+      ],
+      [
+       2.12413,
+       50.46156
+      ],
+      [
+       2.12598,
+       50.46196
+      ],
+      [
+       2.12478,
+       50.46382
+      ],
+      [
+       2.12236,
+       50.4626
+      ],
+      [
+       2.12087,
+       50.46395
+      ],
+      [
+       2.12368,
+       50.46667
+      ],
+      [
+       2.12572,
+       50.46633
+      ],
+      [
+       2.12624,
+       50.46674
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "wood-tramecourt-1415",
+    "kind": "woods",
+    "name": "Wood of Tramecourt (manor closes and park, and the wooded slopes of les Creuses south of the village)",
+    "certainty": "estimate",
+    "source": "North half: etat-major closes of Tramecourt and the chateau park (c_1_1_ocs_ancien.586923, 590196, east part of 586915) and the Cassini wood block west of Tramecourt church (west edge ~2.1455); south half (south of 50.4587, les Creuses) is a guess: woods on both flanks of the English (Gesta) and Belleval 1865 p. 81 (bois de Tramecourt \"aujourd'hui en partie defriches\"); the Tramecourt domain listed as monument historique includes the lieu-dit les Creuses (fr.wikipedia Maisoncelle, Merimee PA62000057)",
+    "note": "West edge kept east of the 1415 Calais road (D104 line) and of La Gacogne, whose etat-major closes are later than 1415 (the burial ground of 1415 lay there)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.1466,
+       50.4685
+      ],
+      [
+       2.1478,
+       50.469
+      ],
+      [
+       2.1499,
+       50.4692
+      ],
+      [
+       2.1508,
+       50.4682
+      ],
+      [
+       2.1536,
+       50.4687
+      ],
+      [
+       2.1552,
+       50.4677
+      ],
+      [
+       2.155,
+       50.4657
+      ],
+      [
+       2.1539,
+       50.4652
+      ],
+      [
+       2.1536,
+       50.4646
+      ],
+      [
+       2.1567,
+       50.4636
+      ],
+      [
+       2.1559,
+       50.4625
+      ],
+      [
+       2.1551,
+       50.462
+      ],
+      [
+       2.1549,
+       50.4607
+      ],
+      [
+       2.1545,
+       50.459
+      ],
+      [
+       2.156,
+       50.4575
+      ],
+      [
+       2.1565,
+       50.4558
+      ],
+      [
+       2.155,
+       50.4545
+      ],
+      [
+       2.1528,
+       50.4547
+      ],
+      [
+       2.1515,
+       50.456
+      ],
+      [
+       2.15,
+       50.4575
+      ],
+      [
+       2.1484,
+       50.4585
+      ],
+      [
+       2.147,
+       50.4592
+      ],
+      [
+       2.1465,
+       50.46
+      ],
+      [
+       2.1468,
+       50.461
+      ],
+      [
+       2.146,
+       50.462
+      ],
+      [
+       2.1462,
+       50.4635
+      ],
+      [
+       2.1458,
+       50.4648
+      ],
+      [
+       2.1465,
+       50.466
+      ],
+      [
+       2.147,
+       50.4672
+      ],
+      [
+       2.1466,
+       50.4685
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "wood-carnoye-1415",
+    "kind": "woods",
+    "name": "Bois de la Carnoye (N-S wood on the valley side west of Tramecourt, behind the French right)",
+    "certainty": "fair",
+    "source": "Today's wood, OSM way 42196749 (27.4 ha; lieu-dit Bois de la Carnoye, BD TOPO), which contains the etat-major strip (c_1_1_ocs_ancien.590243, 590254) and Woodford's \"fringes of wood to the north ... of Tramecourt\" (Wylie ii p. 131 n. 4); Cassini shows wood here"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.15212,
+       50.47747
+      ],
+      [
+       2.14992,
+       50.47483
+      ],
+      [
+       2.15082,
+       50.47347
+      ],
+      [
+       2.15029,
+       50.47277
+      ],
+      [
+       2.14903,
+       50.47341
+      ],
+      [
+       2.14793,
+       50.47362
+      ],
+      [
+       2.14772,
+       50.47399
+      ],
+      [
+       2.14549,
+       50.47282
+      ],
+      [
+       2.14732,
+       50.47168
+      ],
+      [
+       2.14719,
+       50.47049
+      ],
+      [
+       2.14828,
+       50.46952
+      ],
+      [
+       2.14786,
+       50.46902
+      ],
+      [
+       2.14848,
+       50.46874
+      ],
+      [
+       2.14711,
+       50.46877
+      ],
+      [
+       2.14641,
+       50.46824
+      ],
+      [
+       2.14688,
+       50.46624
+      ],
+      [
+       2.14838,
+       50.46476
+      ],
+      [
+       2.14668,
+       50.46461
+      ],
+      [
+       2.14558,
+       50.46449
+      ],
+      [
+       2.14519,
+       50.46547
+      ],
+      [
+       2.14465,
+       50.46657
+      ],
+      [
+       2.14362,
+       50.46817
+      ],
+      [
+       2.14361,
+       50.47025
+      ],
+      [
+       2.14427,
+       50.47118
+      ],
+      [
+       2.1443,
+       50.472
+      ],
+      [
+       2.14466,
+       50.4733
+      ],
+      [
+       2.14739,
+       50.47445
+      ],
+      [
+       2.14851,
+       50.47542
+      ],
+      [
+       2.1487,
+       50.47642
+      ],
+      [
+       2.15011,
+       50.47716
+      ],
+      [
+       2.15145,
+       50.47779
+      ],
+      [
+       2.15212,
+       50.47747
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "wood-maisoncelle-1415",
+    "kind": "woods",
+    "name": "Closes of Maisoncelle (gardens, orchards and hedged closes: the English lodging and baggage)",
+    "certainty": "fair",
+    "source": "Etat-major closes of Maisoncelle (c_1_1_ocs_ancien.586886); Gesta pp. 48-50 (\"hortosque et pomaria\", \"villula et clausuris\"); Oman ii 1924 (\"orchards and enclosures\"); Wylie ii p. 147 (\"the wood of Maisoncelles\")"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.14566,
+       50.45296
+      ],
+      [
+       2.14736,
+       50.45225
+      ],
+      [
+       2.14933,
+       50.45299
+      ],
+      [
+       2.15037,
+       50.45259
+      ],
+      [
+       2.14996,
+       50.45217
+      ],
+      [
+       2.15312,
+       50.45109
+      ],
+      [
+       2.15205,
+       50.45024
+      ],
+      [
+       2.15124,
+       50.45046
+      ],
+      [
+       2.1501,
+       50.44909
+      ],
+      [
+       2.14884,
+       50.44955
+      ],
+      [
+       2.14705,
+       50.44654
+      ],
+      [
+       2.14585,
+       50.447
+      ],
+      [
+       2.1454,
+       50.44632
+      ],
+      [
+       2.14672,
+       50.44537
+      ],
+      [
+       2.14565,
+       50.44442
+      ],
+      [
+       2.14572,
+       50.4434
+      ],
+      [
+       2.14427,
+       50.4422
+      ],
+      [
+       2.1432,
+       50.44194
+      ],
+      [
+       2.14283,
+       50.44322
+      ],
+      [
+       2.14385,
+       50.44452
+      ],
+      [
+       2.14291,
+       50.44523
+      ],
+      [
+       2.14128,
+       50.44327
+      ],
+      [
+       2.13923,
+       50.44392
+      ],
+      [
+       2.1375,
+       50.44249
+      ],
+      [
+       2.13693,
+       50.44271
+      ],
+      [
+       2.13899,
+       50.44468
+      ],
+      [
+       2.13718,
+       50.44464
+      ],
+      [
+       2.13689,
+       50.44528
+      ],
+      [
+       2.13845,
+       50.44739
+      ],
+      [
+       2.13919,
+       50.44735
+      ],
+      [
+       2.14027,
+       50.44851
+      ],
+      [
+       2.14255,
+       50.45205
+      ],
+      [
+       2.14312,
+       50.45186
+      ],
+      [
+       2.1445,
+       50.45308
+      ],
+      [
+       2.14566,
+       50.45296
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "wood-bois-taquet-1415",
+    "kind": "woods",
+    "name": "Bois Taquet (clump south of Maisoncelle)",
+    "certainty": "fair",
+    "source": "Etat-major wood c_1_1_ocs_ancien.590086; lieu-dit le Bois Taquet (BD TOPO); one of Woodford's \"two clumps of wood to the west of Maisoncelles\" (Wylie ii p. 131 n. 4)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.14314,
+       50.44224
+      ],
+      [
+       2.14492,
+       50.43963
+      ],
+      [
+       2.14334,
+       50.43898
+      ],
+      [
+       2.14097,
+       50.4402
+      ],
+      [
+       2.14061,
+       50.44259
+      ],
+      [
+       2.14291,
+       50.44523
+      ],
+      [
+       2.14385,
+       50.44452
+      ],
+      [
+       2.14278,
+       50.44309
+      ],
+      [
+       2.14314,
+       50.44224
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "wood-west-maisoncelle-1415",
+    "kind": "woods",
+    "name": "Clump west of Maisoncelle (perhaps Sutherland's Bois Roger of the 1825 cadastre)",
+    "certainty": "fair",
+    "source": "Etat-major wood c_1_1_ocs_ancien.590087; Woodford's second clump west of Maisoncelles (Wylie ii p. 131 n. 4); identification with Bois Roger (Sutherland 2015 via ABP site) is a guess"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.13666,
+       50.44528
+      ],
+      [
+       2.13718,
+       50.44464
+      ],
+      [
+       2.13899,
+       50.44468
+      ],
+      [
+       2.13764,
+       50.44341
+      ],
+      [
+       2.1366,
+       50.44249
+      ],
+      [
+       2.13543,
+       50.44316
+      ],
+      [
+       2.13495,
+       50.44395
+      ],
+      [
+       2.13498,
+       50.44534
+      ],
+      [
+       2.13666,
+       50.44528
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "wood-longue-haie-1415",
+    "kind": "woods",
+    "name": "Bois de la Longue Haie (north of Tramecourt)",
+    "certainty": "fair",
+    "source": "Etat-major wood c_1_1_ocs_ancien.590290; lieu-dit Bois de la Longue Haie (BD TOPO); Cassini wood block here"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.14921,
+       50.47612
+      ],
+      [
+       2.14888,
+       50.47647
+      ],
+      [
+       2.15148,
+       50.47756
+      ],
+      [
+       2.15224,
+       50.47698
+      ],
+      [
+       2.15027,
+       50.47479
+      ],
+      [
+       2.15112,
+       50.47341
+      ],
+      [
+       2.15098,
+       50.47274
+      ],
+      [
+       2.15019,
+       50.47247
+      ],
+      [
+       2.14994,
+       50.47279
+      ],
+      [
+       2.15041,
+       50.47321
+      ],
+      [
+       2.14985,
+       50.47395
+      ],
+      [
+       2.14905,
+       50.4734
+      ],
+      [
+       2.14853,
+       50.47416
+      ],
+      [
+       2.14874,
+       50.47531
+      ],
+      [
+       2.14921,
+       50.47612
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "wood-above-blangy-1415",
+    "kind": "woods",
+    "name": "Wood on the slope north-west of Blangy (Bois de l'Abbaye today), by the way up from the Ternoise to Maisoncelle",
+    "certainty": "fair",
+    "source": "Etat-major wood c_1_1_ocs_ancien.590054; lieu-dit Bois de l'Abbaye (BD TOPO); Belleval 1865 pp. 79-81 names a \"bois de Blingel\" on the English way up to Maisoncelles: this wood or wood-blingel-1415 (a guess)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.16201,
+       50.42921
+      ],
+      [
+       2.15614,
+       50.43178
+      ],
+      [
+       2.15782,
+       50.42912
+      ],
+      [
+       2.15992,
+       50.42728
+      ],
+      [
+       2.15927,
+       50.42614
+      ],
+      [
+       2.15621,
+       50.42662
+      ],
+      [
+       2.1523,
+       50.42954
+      ],
+      [
+       2.15372,
+       50.43116
+      ],
+      [
+       2.15205,
+       50.43237
+      ],
+      [
+       2.15252,
+       50.43343
+      ],
+      [
+       2.154,
+       50.43375
+      ],
+      [
+       2.15357,
+       50.43558
+      ],
+      [
+       2.1575,
+       50.4376
+      ],
+      [
+       2.15853,
+       50.43755
+      ],
+      [
+       2.15554,
+       50.43283
+      ],
+      [
+       2.1598,
+       50.4379
+      ],
+      [
+       2.16734,
+       50.4412
+      ],
+      [
+       2.16826,
+       50.43997
+      ],
+      [
+       2.16494,
+       50.43908
+      ],
+      [
+       2.16571,
+       50.43789
+      ],
+      [
+       2.16255,
+       50.43608
+      ],
+      [
+       2.16413,
+       50.43428
+      ],
+      [
+       2.16278,
+       50.43298
+      ],
+      [
+       2.16238,
+       50.43201
+      ],
+      [
+       2.16699,
+       50.43219
+      ],
+      [
+       2.16748,
+       50.43109
+      ],
+      [
+       2.16524,
+       50.42939
+      ],
+      [
+       2.16201,
+       50.42921
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "wood-blingel-1415",
+    "kind": "woods",
+    "name": "Wood on the north side of the Ternoise valley opposite Blingel (Belleval's \"bois de Blingel\"?)",
+    "certainty": "fair",
+    "source": "Etat-major wood c_1_1_ocs_ancien.589976 (245 ha); Belleval 1865 pp. 79-81 (Henry crossed at the bridge of Blangy, \"passa au milieu du bois de Blingel\" and went up a small valley to Maisoncelles; the bois de Blingel formed the south side of the plain): which wood Belleval meant is a guess"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.14279,
+       50.42584
+      ],
+      [
+       2.1433,
+       50.42524
+      ],
+      [
+       2.14108,
+       50.42106
+      ],
+      [
+       2.13875,
+       50.42091
+      ],
+      [
+       2.13902,
+       50.41867
+      ],
+      [
+       2.14069,
+       50.41875
+      ],
+      [
+       2.13973,
+       50.41679
+      ],
+      [
+       2.14286,
+       50.41444
+      ],
+      [
+       2.14178,
+       50.4125
+      ],
+      [
+       2.13318,
+       50.41072
+      ],
+      [
+       2.13208,
+       50.41181
+      ],
+      [
+       2.1283,
+       50.41184
+      ],
+      [
+       2.13024,
+       50.40975
+      ],
+      [
+       2.12506,
+       50.41034
+      ],
+      [
+       2.12329,
+       50.4126
+      ],
+      [
+       2.12034,
+       50.41375
+      ],
+      [
+       2.12215,
+       50.41616
+      ],
+      [
+       2.12605,
+       50.41829
+      ],
+      [
+       2.11974,
+       50.41715
+      ],
+      [
+       2.11508,
+       50.41708
+      ],
+      [
+       2.1088,
+       50.41551
+      ],
+      [
+       2.10627,
+       50.41601
+      ],
+      [
+       2.1061,
+       50.41946
+      ],
+      [
+       2.1093,
+       50.41983
+      ],
+      [
+       2.10965,
+       50.42153
+      ],
+      [
+       2.11601,
+       50.42443
+      ],
+      [
+       2.11984,
+       50.42076
+      ],
+      [
+       2.11988,
+       50.42308
+      ],
+      [
+       2.12167,
+       50.42376
+      ],
+      [
+       2.12335,
+       50.42164
+      ],
+      [
+       2.13351,
+       50.42414
+      ],
+      [
+       2.13449,
+       50.42507
+      ],
+      [
+       2.12942,
+       50.42122
+      ],
+      [
+       2.12807,
+       50.4196
+      ],
+      [
+       2.13698,
+       50.42337
+      ],
+      [
+       2.13817,
+       50.42411
+      ],
+      [
+       2.14279,
+       50.42584
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "wood-vaulx-1415",
+    "kind": "woods",
+    "name": "Bois de Vaulx (south of Maisoncelle, above the Ternoise)",
+    "certainty": "fair",
+    "source": "Etat-major wood c_1_1_ocs_ancien.590026; lieu-dit Bois de Vaulx (BD TOPO)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.14425,
+       50.43208
+      ],
+      [
+       2.14144,
+       50.43047
+      ],
+      [
+       2.14113,
+       50.4294
+      ],
+      [
+       2.14225,
+       50.42907
+      ],
+      [
+       2.13973,
+       50.42711
+      ],
+      [
+       2.14064,
+       50.42652
+      ],
+      [
+       2.13952,
+       50.42538
+      ],
+      [
+       2.139,
+       50.4268
+      ],
+      [
+       2.13595,
+       50.42545
+      ],
+      [
+       2.13879,
+       50.42982
+      ],
+      [
+       2.14008,
+       50.43206
+      ],
+      [
+       2.14237,
+       50.43309
+      ],
+      [
+       2.14427,
+       50.43664
+      ],
+      [
+       2.1453,
+       50.43434
+      ],
+      [
+       2.14425,
+       50.43208
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "wood-bois-commun-1415",
+    "kind": "woods",
+    "name": "Bois Commun (east of Bucamps)",
+    "certainty": "fair",
+    "source": "Etat-major wood c_1_1_ocs_ancien.590104; lieu-dit Talus du Bois Commun (BD TOPO)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.12199,
+       50.44796
+      ],
+      [
+       2.12394,
+       50.44684
+      ],
+      [
+       2.12402,
+       50.44635
+      ],
+      [
+       2.12262,
+       50.44632
+      ],
+      [
+       2.12122,
+       50.44492
+      ],
+      [
+       2.12339,
+       50.44416
+      ],
+      [
+       2.12308,
+       50.44346
+      ],
+      [
+       2.12187,
+       50.44304
+      ],
+      [
+       2.12062,
+       50.4448
+      ],
+      [
+       2.12003,
+       50.44647
+      ],
+      [
+       2.11863,
+       50.44761
+      ],
+      [
+       2.12057,
+       50.44869
+      ],
+      [
+       2.12199,
+       50.44796
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "wood-ruisseauville-abbey-1415",
+    "kind": "woods",
+    "name": "Wood of the abbey of Sainte-Marie-au-Bois, Ruisseauville (with rides)",
+    "certainty": "estimate",
+    "source": "Cassini (BnF and AN copies) wood block with crossing rides north of the abbey; gone by the etat-major; Cassini placement is good to ~150 m here; the abbey's name \"au Bois\" (fr.wikipedia Ruisseauville)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.1135,
+       50.4905
+      ],
+      [
+       2.12,
+       50.4908
+      ],
+      [
+       2.127,
+       50.4903
+      ],
+      [
+       2.1282,
+       50.489
+      ],
+      [
+       2.1278,
+       50.4862
+      ],
+      [
+       2.124,
+       50.4856
+      ],
+      [
+       2.118,
+       50.4855
+      ],
+      [
+       2.1138,
+       50.486
+      ],
+      [
+       2.1128,
+       50.488
+      ],
+      [
+       2.1135,
+       50.4905
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "closes-ruisseauville-1415",
+    "kind": "closes",
+    "name": "Closes of Ruisseauville and the abbey (orchards and hedged meadows)",
+    "certainty": "fair",
+    "source": "Etat-major closes c_1_1_ocs_ancien.586975 (EM7.1EM6.1)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.12575,
+       50.48509
+      ],
+      [
+       2.12595,
+       50.4842
+      ],
+      [
+       2.12302,
+       50.48367
+      ],
+      [
+       2.1232,
+       50.48309
+      ],
+      [
+       2.12578,
+       50.48346
+      ],
+      [
+       2.12398,
+       50.48122
+      ],
+      [
+       2.12428,
+       50.48002
+      ],
+      [
+       2.12525,
+       50.48029
+      ],
+      [
+       2.12489,
+       50.48105
+      ],
+      [
+       2.12941,
+       50.48141
+      ],
+      [
+       2.12991,
+       50.47735
+      ],
+      [
+       2.12887,
+       50.47647
+      ],
+      [
+       2.12734,
+       50.47751
+      ],
+      [
+       2.12467,
+       50.4736
+      ],
+      [
+       2.12604,
+       50.47256
+      ],
+      [
+       2.12301,
+       50.47154
+      ],
+      [
+       2.12259,
+       50.47221
+      ],
+      [
+       2.12438,
+       50.47231
+      ],
+      [
+       2.12422,
+       50.47376
+      ],
+      [
+       2.12306,
+       50.47357
+      ],
+      [
+       2.12248,
+       50.47826
+      ],
+      [
+       2.12074,
+       50.47832
+      ],
+      [
+       2.119,
+       50.48017
+      ],
+      [
+       2.11691,
+       50.47952
+      ],
+      [
+       2.11594,
+       50.48126
+      ],
+      [
+       2.1171,
+       50.48154
+      ],
+      [
+       2.11457,
+       50.48619
+      ],
+      [
+       2.1249,
+       50.48778
+      ],
+      [
+       2.12575,
+       50.48509
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "village-azincourt",
+    "kind": "village",
+    "name": "Azincourt",
+    "certainty": "sure",
+    "source": "OSM church way 232903649 (church rebuilt 1569, on the old site)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.12941,
+     50.46243
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "village-tramecourt",
+    "kind": "village",
+    "name": "Tramecourt",
+    "certainty": "sure",
+    "source": "OSM church way 245981774"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.15291,
+     50.46295
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "village-maisoncelle",
+    "kind": "village",
+    "name": "Maisoncelle (Maisoncelles)",
+    "certainty": "sure",
+    "source": "OSM church way 366825756"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.14439,
+     50.44907
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "village-ruisseauville",
+    "kind": "village",
+    "name": "Ruisseauville",
+    "certainty": "sure",
+    "source": "OSM church way 245879756"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.12452,
+     50.48102
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "village-canlers",
+    "kind": "village",
+    "name": "Canlers",
+    "certainty": "sure",
+    "source": "OSM church way 245779077"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.1414,
+     50.48234
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "village-ambricourt",
+    "kind": "village",
+    "name": "Ambricourt",
+    "certainty": "sure",
+    "source": "OSM church way 245773548"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.17509,
+     50.46772
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "village-blangy",
+    "kind": "village",
+    "name": "Blangy (Blangy-sur-Ternoise), with the bridge over the Ternoise",
+    "certainty": "sure",
+    "source": "OSM church way 165774437; Le Fevre i ch. LXIX p. 242 (\"ung passage et grant destroit\")"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.16889,
+     50.42206
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "village-bealencourt",
+    "kind": "village",
+    "name": "Bealencourt",
+    "certainty": "sure",
+    "source": "OSM church way 246589732"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.12255,
+     50.43594
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "village-bucamps",
+    "kind": "village",
+    "name": "Bucamps",
+    "certainty": "sure",
+    "source": "OSM church way 232903648; Cassini"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.10356,
+     50.44902
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "castle-azincourt",
+    "kind": "castle",
+    "name": "Castle of Azincourt (mound; a farm on it by 1865)",
+    "certainty": "fair",
+    "source": "OSM node 13644722312; Belleval 1865 p. 122 (\"la butte de l'ancienne forteresse\")"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.13157,
+     50.4619
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "manor-tramecourt",
+    "kind": "manor",
+    "name": "Manor of Tramecourt (site of the later chateau)",
+    "certainty": "guess",
+    "source": "OSM way 245981672 (chateau of the 17th-18th c.); the seigneurie of Tramecourt is attested in 1415 (three Tramecourts died there, fr.wikipedia Tramecourt); the 1415 house is assumed on the same site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.15268,
+     50.46232
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "abbey-ruisseauville",
+    "kind": "abbey",
+    "name": "Abbey of Sainte-Marie-au-Bois, Ruisseauville (Augustinian canons)",
+    "certainty": "fair",
+    "source": "OSM chapel way 613155362, the one building left; Cassini \"Abbaye\"; fr.wikipedia Ruisseauville"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.11943,
+     50.48248
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "motte-canlers",
+    "kind": "castle",
+    "name": "Motte of Canlers",
+    "certainty": "fair",
+    "source": "OSM node 9026330228"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.13947,
+     50.4841
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "burial-gacogne",
+    "kind": "burial",
+    "name": "Burial pits of 1415 (traditional site: La Gacogne, the Calvaire)",
+    "certainty": "fair",
+    "source": "OSM node 6940284257; Woodford 1818 map \"Place of Interment of 5800 French Knights\" and dig (Sutherland ABP pages); Cassini \"Chap. de la Gacogne\" (chapel 1734-1793); Belleval 1865 p. 121; geophysics 2002/2007 found the chapel but no pits"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.14057,
+     50.46519
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "burial-square",
+    "kind": "burial",
+    "name": "Burial ground of 1415 as Monstrelet gives it (a square of 25 [feet or yards], three pits), centred on the Calvaire",
+    "certainty": "estimate",
+    "source": "Monstrelet (Douet-d'Arcq iii) \"mesurer en quarreure vingt-cinq piez\"; Johnes reads 25 yards: drawn as a ~23 m square; Belleval says over an arpent - size is uncertain"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.14049,
+       50.46529
+      ],
+      [
+       2.14065,
+       50.46529
+      ],
+      [
+       2.14065,
+       50.46509
+      ],
+      [
+       2.14049,
+       50.46509
+      ],
+      [
+       2.14049,
+       50.46529
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "road-calais-1415",
+    "kind": "road",
+    "name": "The road to Calais: Blangy - up to the plateau - between Azincourt and Tramecourt - Ruisseauville (today the D104)",
+    "certainty": "fair",
+    "source": "OSM D104 ways (ids listed in osm_ways); Wylie ii p. 131 (\"the high-road to Calais\" running S-N through the field, Maisoncelles and Azincourt on the left, Tramecourt on the right); Gesta pp. 47-49 (\"campum ... per quem erat transitus noster versus Calesiam\"); a road on this line on the etat-major",
+    "osm_ways": [
+     94998054,
+     154658966,
+     154683663,
+     154683669,
+     165725200,
+     165725201,
+     165725202,
+     165725203,
+     167918770,
+     167918879,
+     208825879,
+     245843243,
+     245879741,
+     290762519,
+     326593605,
+     469925611,
+     469925613,
+     469926851,
+     484387265,
+     545562774,
+     547745939,
+     945822545,
+     1304462192,
+     1304462193,
+     1308978917,
+     1308978920,
+     1308978933,
+     1308978936,
+     1317588362
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      2.12421,
+      50.48324
+     ],
+     [
+      2.12474,
+      50.4827
+     ],
+     [
+      2.12476,
+      50.4823
+     ],
+     [
+      2.1238,
+      50.48106
+     ],
+     [
+      2.12394,
+      50.48105
+     ],
+     [
+      2.12447,
+      50.4803
+     ],
+     [
+      2.1278,
+      50.47825
+     ],
+     [
+      2.13176,
+      50.47548
+     ],
+     [
+      2.13462,
+      50.47376
+     ],
+     [
+      2.13663,
+      50.47007
+     ],
+     [
+      2.13993,
+      50.4658
+     ],
+     [
+      2.14132,
+      50.46371
+     ],
+     [
+      2.14362,
+      50.4616
+     ],
+     [
+      2.14533,
+      50.45954
+     ],
+     [
+      2.1463,
+      50.45719
+     ],
+     [
+      2.14835,
+      50.45572
+     ],
+     [
+      2.15333,
+      50.45324
+     ],
+     [
+      2.15452,
+      50.4522
+     ],
+     [
+      2.15625,
+      50.45006
+     ],
+     [
+      2.1595,
+      50.44781
+     ],
+     [
+      2.16565,
+      50.44412
+     ],
+     [
+      2.1673,
+      50.44269
+     ],
+     [
+      2.16868,
+      50.44102
+     ],
+     [
+      2.1709,
+      50.43741
+     ],
+     [
+      2.17097,
+      50.43697
+     ],
+     [
+      2.17057,
+      50.4363
+     ],
+     [
+      2.17222,
+      50.43321
+     ],
+     [
+      2.17242,
+      50.4289
+     ],
+     [
+      2.17199,
+      50.42835
+     ],
+     [
+      2.17202,
+      50.42802
+     ],
+     [
+      2.17218,
+      50.42687
+     ],
+     [
+      2.17311,
+      50.42509
+     ],
+     [
+      2.17203,
+      50.42386
+     ],
+     [
+      2.17166,
+      50.42299
+     ],
+     [
+      2.17031,
+      50.4219
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "road-azincourt-tramecourt-1415",
+    "kind": "road",
+    "name": "Azincourt - La Gacogne - Tramecourt (today the D71)",
+    "certainty": "fair",
+    "source": "OSM D71 ways; Viollet-le-Duc and Ramsay (via Wylie ii p. 147 n.) use the Azincourt-Tramecourt road as a reference line; the etat-major shows it",
+    "osm_ways": [
+     26262868,
+     94998013,
+     154157842,
+     154163618,
+     154163619,
+     154163643,
+     154658962,
+     245774727,
+     245774729,
+     383796771,
+     755024833,
+     755636897,
+     826253905,
+     945829964,
+     1002022556,
+     1292818089,
+     1304462182,
+     1304462183
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      2.12427,
+      50.46523
+     ],
+     [
+      2.12685,
+      50.46427
+     ],
+     [
+      2.12878,
+      50.46298
+     ],
+     [
+      2.13047,
+      50.46239
+     ],
+     [
+      2.13155,
+      50.46123
+     ],
+     [
+      2.13288,
+      50.46038
+     ],
+     [
+      2.13491,
+      50.46149
+     ],
+     [
+      2.1355,
+      50.46199
+     ],
+     [
+      2.14155,
+      50.46346
+     ],
+     [
+      2.1455,
+      50.46459
+     ],
+     [
+      2.14663,
+      50.46498
+     ],
+     [
+      2.14749,
+      50.4655
+     ],
+     [
+      2.15041,
+      50.46371
+     ],
+     [
+      2.1507,
+      50.46383
+     ],
+     [
+      2.15137,
+      50.46368
+     ],
+     [
+      2.15194,
+      50.4637
+     ],
+     [
+      2.15267,
+      50.4641
+     ],
+     [
+      2.15382,
+      50.46548
+     ],
+     [
+      2.15515,
+      50.46585
+     ],
+     [
+      2.15636,
+      50.46642
+     ],
+     [
+      2.15784,
+      50.46666
+     ],
+     [
+      2.15892,
+      50.46671
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "road-azincourt-maisoncelle-1415",
+    "kind": "road",
+    "name": "Azincourt - Maisoncelle down the dry valley of le Morival (today the D71 E3): the way of the raid on the English baggage",
+    "certainty": "fair",
+    "source": "OSM D71 E3 ways; etat-major road; Monstrelet (the raiders came from Azincourt)",
+    "osm_ways": [
+     94998050,
+     94998077,
+     154656111,
+     945829961,
+     1304462194
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      2.13288,
+      50.46038
+     ],
+     [
+      2.1343,
+      50.45945
+     ],
+     [
+      2.13593,
+      50.45797
+     ],
+     [
+      2.13975,
+      50.45322
+     ],
+     [
+      2.14197,
+      50.45107
+     ],
+     [
+      2.14394,
+      50.4494
+     ],
+     [
+      2.14366,
+      50.44884
+     ],
+     [
+      2.14367,
+      50.44822
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "road-maisoncelle-blangy-1415",
+    "kind": "road",
+    "name": "Maisoncelle - Blangy, the old way south-east over the plateau",
+    "certainty": "guess",
+    "source": "OSM lane 154157825 and path 1304658395; a road on this line on the etat-major; that the English used it on 24 October is a guess (they may have come up the D104 line)",
+    "osm_ways": [
+     154157825,
+     1304658395
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      2.14728,
+      50.44845
+     ],
+     [
+      2.14812,
+      50.44809
+     ],
+     [
+      2.14903,
+      50.44641
+     ],
+     [
+      2.15135,
+      50.44373
+     ],
+     [
+      2.15315,
+      50.44232
+     ],
+     [
+      2.15525,
+      50.44117
+     ],
+     [
+      2.15759,
+      50.4396
+     ],
+     [
+      2.15962,
+      50.43781
+     ],
+     [
+      2.15875,
+      50.43671
+     ],
+     [
+      2.15782,
+      50.43505
+     ],
+     [
+      2.1572,
+      50.43463
+     ],
+     [
+      2.15681,
+      50.43413
+     ],
+     [
+      2.15655,
+      50.43292
+     ],
+     [
+      2.15724,
+      50.43208
+     ],
+     [
+      2.15815,
+      50.43149
+     ],
+     [
+      2.15839,
+      50.43103
+     ],
+     [
+      2.15939,
+      50.43051
+     ],
+     [
+      2.16008,
+      50.43034
+     ],
+     [
+      2.16046,
+      50.43038
+     ],
+     [
+      2.16199,
+      50.4298
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "road-hesdin-fruges-1415",
+    "kind": "road",
+    "name": "Hesdin - Ruisseauville - Fruges (today the D928)",
+    "certainty": "fair",
+    "source": "OSM D928 ways; the only road in the etat-major roads layer (b_1_troncon_de_route) and drawn on Cassini through \"Rousseauville\"",
+    "osm_ways": [
+     61406061,
+     62150299,
+     193461796,
+     193461800,
+     339199934,
+     372638640,
+     384947958,
+     384947960,
+     508177374,
+     508177375,
+     544491032,
+     547745936,
+     547745937,
+     547745938,
+     755636894,
+     755636895,
+     755636896,
+     863323156,
+     863323157,
+     1117881360,
+     1117881361,
+     1118465803,
+     1118465804,
+     1189803650,
+     1189803651,
+     1189814762,
+     1308978934,
+     1308978935
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      2.12947,
+      50.49916
+     ],
+     [
+      2.12529,
+      50.48426
+     ],
+     [
+      2.1249,
+      50.4836
+     ],
+     [
+      2.12292,
+      50.48272
+     ],
+     [
+      2.12108,
+      50.48218
+     ],
+     [
+      2.11988,
+      50.48143
+     ],
+     [
+      2.11863,
+      50.48001
+     ],
+     [
+      2.11719,
+      50.47885
+     ],
+     [
+      2.11096,
+      50.47306
+     ],
+     [
+      2.08,
+      50.44391
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ternoise-crossing-blangy",
+    "kind": "crossing",
+    "name": "Crossing of the Ternoise at Blangy (24 October)",
+    "certainty": "guess",
+    "source": "Site taken at the village bridge by the church, OSM way 236802979 (Rue de la Mairie); the D104 bridge (way 165725201) is the other candidate; Le Fevre i ch. LXIX p. 242 (\"ung passage et grant destroit\")"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.1673,
+     50.4238
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "english-line-first",
+    "kind": "position",
+    "name": "English line at dawn, 25 October (before the advance)",
+    "certainty": "fair",
+    "source": "Gesta p. 49 (\"non longe a requietione sua\"); Wylie ii p. 147 (\"in front of the wood of Maisoncelles\"); Oman ii 1924 (about 1,100 yd across, south of the two villages); ends on the 1415 woods as proposed here (frontage 1,030 m between the woods)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      2.1376,
+      50.4556
+     ],
+     [
+      2.146,
+      50.4555
+     ],
+     [
+      2.1519,
+      50.4553
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "english-line-advanced",
+    "kind": "position",
+    "name": "English line after the advance (late morning), stakes planted",
+    "certainty": "fair",
+    "source": "Advance of about 400 yd (Oman ii 1924; Ramsay via Wylie) to within long bowshot of the French; here 390 m, to the narrowest part of the gap (675 m between the woods); Le Fevre and Waurin (the English moved forward and replanted their stakes)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      2.1378,
+      50.4591
+     ],
+     [
+      2.143,
+      50.459
+     ],
+     [
+      2.1473,
+      50.459
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "french-vanguard",
+    "kind": "position",
+    "name": "French vanguard (dismounted men-at-arms) between the two woods",
+    "certainty": "fair",
+    "source": "Le Fevre i ch. LXXI p. 252 (\"entre deux petis bois, l'un serant a Agincourt et l'autre a Tramecourt\"); Monstrelet (Maisoncelles three bowshots from the French); 700 m from the first English line, 310 m from the advanced one; frontage 830 m between the woods"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      2.1357,
+      50.4619
+     ],
+     [
+      2.141,
+      50.4618
+     ],
+     [
+      2.1463,
+      50.4618
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "french-main-battle",
+    "kind": "position",
+    "name": "French main battle",
+    "certainty": "estimate",
+    "source": "Behind the vanguard in the same neck of ground (frontage 765 m between the woods); depth between the lines is not given by the sources: 350 m is an estimate"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      2.1345,
+      50.4651
+     ],
+     [
+      2.14,
+      50.465
+     ],
+     [
+      2.1455,
+      50.465
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "french-rearguard",
+    "kind": "position",
+    "name": "French rearguard (mounted) where the ground opens out toward Ruisseauville",
+    "certainty": "estimate",
+    "source": "Wylie ii p. 132 (the space \"opens out again amply towards Ruisseauville\"); Oman via Wylie (French toward Ruisseauville); placement and depth estimated"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      2.129,
+      50.4705
+     ],
+     [
+      2.1365,
+      50.4702
+     ],
+     [
+      2.1435,
+      50.47
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "french-wing-azincourt",
+    "kind": "position",
+    "name": "French mounted wing on the Azincourt side",
+    "certainty": "estimate",
+    "source": "Gesta p. 49 (horsemen \"ad utrumque latus aciei eorum anterioris\"); Le Fevre i ch. LXXI p. 255 (half \"par le coste d'Agincourt\"); Monstrelet (wings under Vendome and Clignet de Brabant)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.1368,
+     50.461
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "french-wing-tramecourt",
+    "kind": "position",
+    "name": "French mounted wing on the Tramecourt side",
+    "certainty": "estimate",
+    "source": "Le Fevre i ch. LXXI p. 255 (the other half \"par devers Tramecourt\"); Gesta"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.1455,
+     50.461
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "english-archers-tramecourt-meadow",
+    "kind": "position",
+    "name": "200 English archers said to have been hidden in a meadow at Tramecourt",
+    "certainty": "guess",
+    "source": "Monstrelet and Le Fevre i ch. LXXI pp. 250-251 (\"vers Tramecourt, par dedens ung pres ... a l'endroit de l'avant-garde\"); Le Fevre adds that an Englishman present denied it: doubtful"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.1485,
+     50.4612
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "english-baggage",
+    "kind": "position",
+    "name": "English baggage, horses and the king's lodging (Maisoncelle closes)",
+    "certainty": "fair",
+    "source": "Gesta p. 50 (\"in praefata villula et clausuris\", then \"ad dorsum praelii\"); Oman ii 1924 (camp and baggage at Maisoncelles, a mile behind the French front); Monstrelet (the raid)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.1452,
+     50.4527
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "langlais-field",
+    "kind": "field-name",
+    "name": "L'Anglais, field name of the 1825 cadastre (Sutherland: a tradition of the English camp)",
+    "certainty": "guess",
+    "source": "Sutherland 2015 via the ABP site (\"to the south of the valley and to the northwest of Maisoncelle\"); position read from that description, the cadastre itself not fetched"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.136,
+     50.4485
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "morival",
+    "kind": "field-name",
+    "name": "Le Morival (dry valley; Woodford's \"Mont Morial\", where locals said the battle began)",
+    "certainty": "sure",
+    "source": "BD TOPO lieu-dit (topo-bdtopo-lieux-dits.json); Sutherland 2015 via the ABP site; Crosthwaite on Woodford"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.1366,
+     50.4515
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "cassini-battle-label",
+    "kind": "field-name",
+    "name": "\"Bataille du 25 Octobre 1415\" on the Cassini map (label and crossed swords west of Azincourt)",
+    "certainty": "sure",
+    "source": "Cassini, BnF and AN copies (topo-cassini-*.jpg); the label may only be placed where the sheet had room"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.115,
+     50.465
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "chapel-gacogne-1734",
+    "kind": "site",
+    "name": "Chapel of La Gacogne (1734-1793) over the graves; Calvaire since about 1870",
+    "certainty": "sure",
+    "source": "Cassini \"Chap. de la Gacogne\"; Belleval 1865; Nicolas 1833; Sutherland ABP (brick fragments found 2007); OSM node 6940284257"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.14057,
+     50.46519
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "priory-barn-azincourt",
+    "kind": "site",
+    "name": "Barn and house of the priory of Saint-Georges of Hesdin at Azincourt, fired by English scouts (site unknown; the field name les Cotes de Saint-Georges lies west of the village)",
+    "certainty": "guess",
+    "source": "Monstrelet (Douet-d'Arcq iii); BD TOPO lieu-dit les Cotes de Saint-Georges; the link between the two is a guess"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.1173,
+     50.4591
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "french-camp-night",
+    "kind": "camp",
+    "name": "French bivouac on the night of 24-25 October (on the field and round Azincourt and Ruisseauville)",
+    "certainty": "estimate",
+    "source": "Le Fevre i ch. LXIX p. 242 (the French went \"a Rousseauville et a Azincourt\") and ch. LXX p. 246 (\"se logerent ou champ qui estoit entre Agincourt et Tramecourt\"); Monstrelet; the extent is an estimate"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.13,
+       50.4668
+      ],
+      [
+       2.145,
+       50.466
+      ],
+      [
+       2.148,
+       50.47
+      ],
+      [
+       2.144,
+       50.477
+      ],
+      [
+       2.133,
+       50.479
+      ],
+      [
+       2.1265,
+       50.4745
+      ],
+      [
+       2.1268,
+       50.469
+      ],
+      [
+       2.13,
+       50.4668
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "english-camp-night",
+    "kind": "camp",
+    "name": "English lodging on the night of 24-25 October (Maisoncelle, its gardens and orchards)",
+    "certainty": "fair",
+    "source": "Gesta p. 48 (\"villulam ... ubi habuimus domos sed paucissimas, hortosque et pomaria\"); Le Fevre i ch. LXIX; same outline as the closes of Maisoncelle"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.14566,
+       50.45296
+      ],
+      [
+       2.14736,
+       50.45225
+      ],
+      [
+       2.14933,
+       50.45299
+      ],
+      [
+       2.15037,
+       50.45259
+      ],
+      [
+       2.14996,
+       50.45217
+      ],
+      [
+       2.15312,
+       50.45109
+      ],
+      [
+       2.15205,
+       50.45024
+      ],
+      [
+       2.15124,
+       50.45046
+      ],
+      [
+       2.1501,
+       50.44909
+      ],
+      [
+       2.14884,
+       50.44955
+      ],
+      [
+       2.14705,
+       50.44654
+      ],
+      [
+       2.14585,
+       50.447
+      ],
+      [
+       2.1454,
+       50.44632
+      ],
+      [
+       2.14672,
+       50.44537
+      ],
+      [
+       2.14565,
+       50.44442
+      ],
+      [
+       2.14572,
+       50.4434
+      ],
+      [
+       2.14427,
+       50.4422
+      ],
+      [
+       2.1432,
+       50.44194
+      ],
+      [
+       2.14283,
+       50.44322
+      ],
+      [
+       2.14385,
+       50.44452
+      ],
+      [
+       2.14291,
+       50.44523
+      ],
+      [
+       2.14128,
+       50.44327
+      ],
+      [
+       2.13923,
+       50.44392
+      ],
+      [
+       2.1375,
+       50.44249
+      ],
+      [
+       2.13693,
+       50.44271
+      ],
+      [
+       2.13899,
+       50.44468
+      ],
+      [
+       2.13718,
+       50.44464
+      ],
+      [
+       2.13689,
+       50.44528
+      ],
+      [
+       2.13845,
+       50.44739
+      ],
+      [
+       2.13919,
+       50.44735
+      ],
+      [
+       2.14027,
+       50.44851
+      ],
+      [
+       2.14255,
+       50.45205
+      ],
+      [
+       2.14312,
+       50.45186
+      ],
+      [
+       2.1445,
+       50.45308
+      ],
+      [
+       2.14566,
+       50.45296
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ground-english-side",
+    "kind": "ground",
+    "name": "Fallow and stubble (\"gaskieres\"), firmer ground where the English stood",
+    "certainty": "estimate",
+    "source": "Chronique de Ruisseauville via Belleval 1865 p. 87 note (\"les Engles estoient logies sur les gaskieres et en dure terre\"); extent estimated"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.137,
+       50.454
+      ],
+      [
+       2.1525,
+       50.454
+      ],
+      [
+       2.15,
+       50.4575
+      ],
+      [
+       2.1484,
+       50.4585
+      ],
+      [
+       2.1378,
+       50.4585
+      ],
+      [
+       2.137,
+       50.454
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ground-french-side",
+    "kind": "ground",
+    "name": "Young wheat on freshly ploughed land, soaked by rain: deep mud where the French stood and advanced",
+    "certainty": "estimate",
+    "source": "Le Fevre i ch. LXIX p. 244 (\"une belle plaine de josne bled et vers\") and ch. LXXI p. 252 (\"la place qui estoit molle et effondree\"); Waurin (tr. Hardy) \"a fine field of young corn\"; Saint-Denis v 556 (\"recenter cultro et vomere culto ... lutoso\"); Chronique de Ruisseauville via Belleval 1865 p. 87 note (\"les Franchois estoyent sur les bles\"); extent estimated"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.1378,
+       50.4585
+      ],
+      [
+       2.1484,
+       50.4585
+      ],
+      [
+       2.147,
+       50.4592
+      ],
+      [
+       2.1465,
+       50.46
+      ],
+      [
+       2.1468,
+       50.461
+      ],
+      [
+       2.146,
+       50.462
+      ],
+      [
+       2.1462,
+       50.4635
+      ],
+      [
+       2.1458,
+       50.4648
+      ],
+      [
+       2.1465,
+       50.466
+      ],
+      [
+       2.145,
+       50.472
+      ],
+      [
+       2.129,
+       50.473
+      ],
+      [
+       2.13,
+       50.4668
+      ],
+      [
+       2.1334,
+       50.4635
+      ],
+      [
+       2.134,
+       50.462
+      ],
+      [
+       2.1355,
+       50.461
+      ],
+      [
+       2.1377,
+       50.459
+      ],
+      [
+       2.1378,
+       50.4585
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

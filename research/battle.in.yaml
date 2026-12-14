@@ -1,0 +1,229 @@
+id: agincourt-1415
+name: Battle of Agincourt
+war: hundred-years-war
+step: 6
+start: 1415-10-25T05:30
+end: 1415-10-25T18:30
+view:
+  center: [2.1420, 50.4600]
+  size_km: [5.2, 3.6]
+sides:
+  - { id: eng, name: Henry V and the English, ink: red, polities: [england] }
+  - { id: fra, name: French, ink: navy, polities: [france] }
+terrain:
+  relief:
+    base_smoothing_m: 40
+    exaggeration: 3
+    contour_interval_m: 2.5
+    resolution_m: 8
+    margin: [0.35, 0.45]
+    elevation:
+      grid: research/downloads/rgealti-5m
+      source: "IGN RGE ALTI, bare earth from lidar, read at 5 m through the Géoplateforme WMS-R (Licence Ouverte Etalab 2.0, \"Source: IGN\"; research/fetch.d/dem.sh)"
+    exclude:
+@@EXCLUDES@@
+  ground:
+    default: { kind: winter-grain, text: "Open field on the chalk plateau, much of it freshly ploughed and sown with wheat: \"une belle plaine de josne bled et vers\" (Le Fèvre). After a night of rain the loam is deep, clinging mud, churned by the French horses walked about all night: worst going for men in armour.", source: "Le Fèvre i. 244, 252; Waurin; Saint-Denis v. 556-559 (topography.md 7)", estimate: true, why: "The sources tell the field between the armies; the rest of the open country is drawn the same" }
+    areas:
+@@AREAS@@
+  features:
+@@FEATURES@@
+
+units:
+@@UNITS@@
+
+people:
+@@PEOPLE@@
+
+moments:
+  - t: 1415-10-25T05:30   # chronology A2-A7, B1; time-of-day 4, 6, 8
+    title: The night before
+    view: { center: [2.1430, 50.4590], size_km: [3.6, 2.6] }
+    body:
+      - "Friday 25 October 1415, St Crispin's Day. Henry V of England is marching from Harfleur towards Calais with a sick and hungry army. Yesterday he crossed the Ternoise at Blangy and found a much larger French army across his road. At sunset the French settled on the field between Azincourt and Tramecourt, and Henry took his men into the little village of Maisoncelle, with very few houses but gardens and orchards."
+      - "It has rained almost all night. The English kept silence, so that hardly a voice was heard. The French, on the freshly ploughed field, walked in mud over their ankles, many of them on horseback all night. The moon, a half moon, stands high in the south; dawn is ten minutes away."
+    facts:
+      - [Sunrise, "06:54 (local mean time; sunset 16:34)"]
+      - [English, "about 8,500: 1,500 men-at-arms and 7,000 archers (pay records; the chaplain's Gesta says 6,000)"]
+      - [French, "about 10,000 men-at-arms and 4,500 archers and crossbowmen, with a mounted rearguard (modern estimates; chroniclers gave far more)"]
+  - t: 1415-10-25T05:45   # chronology B2-B3
+    title: Masses and battle order
+    view: { center: [2.1430, 50.4560], size_km: [3.0, 2.2] }
+    body:
+      - "In Maisoncelle the king hears three masses, one after another, armed in all his harness but his head. Those who have not confessed find priests."
+      - "On the field the Constable of France, Charles d'Albret, orders three battles: a vanguard and a main battle on foot, and a rearguard on horseback. On each flank of the vanguard a body of horse is to ride down the English archers. The princes have quarrelled over the honour of the vanguard, and all of them stand in it."
+  - t: 1415-10-25T06:30   # chronology B4; time-of-day 8
+    title: Out of Maisoncelle
+    view: { center: [2.1440, 50.4545], size_km: [2.4, 1.7] }
+    body:
+      - "Before sunrise Henry puts on his helmet with its crown, mounts a small grey horse without spurs and, without sounding trumpets, leads his men out of their lodgings onto a fine plain of young green wheat."
+      - "The baggage, the horses, the pages and the sick stay behind in Maisoncelle, with one gentleman, ten lances and twenty archers to guard them."
+  - t: 1415-10-25T07:00   # chronology B4; forces 2
+    title: "\"Pryme\""
+    view: { center: [2.1445, 50.4555], size_km: [2.0, 1.4] }
+    body:
+      - "The English stand in one line, three battles of men-at-arms about four deep: the Duke of York's on the right, toward Tramecourt wood, the king's in the centre, Lord Camoys' on the left, toward Azincourt wood. The archers, four in every five men, stand in two wings, a little forward, and perhaps in wedges between the battles. Each has a stake sharpened at both ends, driven in before him against the horse."
+      - "Henry asks the time of day. \"Pryme,\" they tell him. \"Thanne nowe is gode tyme, for alle Engelond prayeth for vs.\""
+    facts:
+      - [English line, "about 1,000 m between the woods, 700 m from the French"]
+  - t: 1415-10-25T07:15   # chronology B5
+    title: The king's speech
+    view: { center: [2.1445, 50.4555], size_km: [2.0, 1.4] }
+    body:
+      - "Henry rides along his line on the grey horse. He has come to recover his rightful inheritance, he tells them; his forebears beat the French many times; and the French have boasted that they will cut three fingers off the right hand of every English archer they take."
+      - "\"Sire, nous pryons Dieu qui vous doint bonne vie et la victoire sur noz ennemis,\" the English answer, so Le Fèvre, who was with them, remembered."
+  - t: 1415-10-25T07:40   # chronology B6; time-of-day 7
+    title: The standoff
+    view: { center: [2.1420, 50.4610], size_km: [2.4, 1.7] }
+    body:
+      - "Neither army moves. The French sit by their banners, eat and drink, make peace with old enemies and embrace, sure that the English cannot escape them. They shorten their lances for fighting on foot. Their own archers and crossbowmen are sent behind: the place is so narrow there is room only for the men-at-arms."
+      - "The English eat and drink too. Now and then French horsemen ride out between the armies and are driven back by the archers. The chaplain who wrote the Gesta says much of the day was spent so; the Burgundian chroniclers say the French waited until between nine and ten."
+    facts:
+      - [Between the armies, "about 700 m: three bowshots (Livius), almost a mile (Walsingham)"]
+  - t: 1415-10-25T09:00   # chronology B7, B8 (Monstrelet's barn); time-of-day 8
+    title: A parley
+    view: { center: [2.1430, 50.4590], size_km: [2.0, 1.4] }
+    body:
+      - "Men from each side meet between the armies. In Le Fèvre's account the French offer Henry Guyenne and his old conquests in Picardy if he gives up his claim to the crown and hands back Harfleur; he asks for Guyenne, five cities, Ponthieu, the French king's daughter Catherine and 800,000 crowns. Both refuse. Livius has three French lords come to the king instead, and be sent back to call their men to battle before night."
+      - "Monstrelet adds that English riders burned a barn of the priory of St George at Azincourt to frighten the French, and that 200 archers slipped into a meadow at Tramecourt; Le Fèvre and Waurin, on the word of a man with the king, deny the archers."
+  - t: 1415-10-25T09:35   # chronology B8-B9
+    title: "\"Nestrocq\""
+    view: { center: [2.1445, 50.4560], size_km: [1.6, 1.1] }
+    body:
+      - "The French will not come on. Henry and his council decide that waiting helps only the enemy; he sends for the baggage to follow behind the army."
+      - "Sir Thomas Erpingham, who has set the archers in place, rides out before them with two others, throws his baton into the air crying \"Nestrocq\" (perhaps \"Now strike\"), dismounts and takes his place in the king's battle. \"Avaunt banarer!\" cries the king. The English kneel, each takes a little earth in his mouth, and they shout."
+  - t: 1415-10-25T09:40   # chronology B10
+    title: The advance
+    view: { center: [2.1440, 50.4575], size_km: [1.6, 1.1] }
+    body:
+      - "The English march forward with a great cry, steadily and in order, halt to take breath, cry again and march on, about 400 yards. Within long bowshot of the French they stop, and the archers drive in their stakes again."
+      - "The stakes are set again in Le Fèvre's account; Elmham has them left behind. Here the English stop where the gap between the woods is narrowest, about 700 m."
+  - t: 1415-10-25T09:50   # chronology B11; time-of-day 8
+    title: The first volley
+    view: { center: [2.1425, 50.4600], size_km: [1.6, 1.1] }
+    body:
+      - "The archers shoot \"à la volée\", from as far as their bows will carry. French trumpets sound; the men-at-arms put on their helmets and bow their heads, so that the arrows do not go in at their visors. Their crossbowmen loose one hasty volley from behind and fall back."
+    facts:
+      - [Hour, "between nine and ten (Le Fèvre, Monstrelet, Saint-Denis)"]
+  - t: 1415-10-25T09:52   # chronology B12
+    title: The horse charge
+    view: { center: [2.1425, 50.4600], size_km: [1.4, 1.0] }
+    body:
+      - "The horse meant to break the archers charge both wings. Of the 800 or more chosen for it many are missing: men have gone to warm themselves or feed their horses. On the Azincourt side Guillaume de Saveuse rides with about 300 lances; on the Tramecourt side Clignet de Bréban has only six score."
+      - "The soft ground loosens the stakes, but the arrows stop the charge. Saveuse and two others ride into the stakes; their horses fall and the archers kill them. Clignet's men leave him and flee."
+  - t: 1415-10-25T09:55   # chronology B13
+    title: Horses through the vanguard
+    view: { center: [2.1420, 50.4610], size_km: [1.4, 1.0] }
+    body:
+      - "Wounded horses, mad with the arrows, bolt back through the French vanguard, break it open in several places and push it back onto the newly sown ground."
+      - "Then the vanguard comes on, on foot, through the mud: Albret and Boucicaut, the dukes of Orléans and Bourbon, the counts of Eu and Richemont, packed so close that only the front ranks can lift their arms, their heads down under the arrows. Their wings, under Richemont and Vendôme, are driven back by the archers."
+  - t: 1415-10-25T10:10   # chronology B14
+    title: The clash at the banners
+    view: { center: [2.1425, 50.4595], size_km: [1.0, 0.7] }
+    body:
+      - "The French split into three columns and fall on the three places where the English banners stand. At the first meeting of lances they drive the English back almost a lance's length."
+      - "The Gesta says they divided either to escape the arrows or to break in faster at the banners."
+  - t: 1415-10-25T10:20   # chronology B15; forces 2
+    title: The crush
+    view: { center: [2.1425, 50.4595], size_km: [1.0, 0.7] }
+    body:
+      - "The English win back their ground. The archers shoot into the flanks of the columns until their arrows are spent, then leave their stakes and fall on the French with swords, axes, mallets and the stakes themselves. The press from behind is so great that the living fall on the dead."
+      - "At each of the three banners the heaps of dead and crushed grow higher than a man; the English climb them and kill those below. Nobody has time to take prisoners. Here the Constable falls, and the Duke of York on the English side; the Earl of Suffolk too."
+    facts:
+      - [Killed, "Charles d'Albret, Constable; Edward, Duke of York; Michael, Earl of Suffolk (their hours are not known)"]
+  - t: 1415-10-25T10:28   # chronology B19 (the Gesta's time); forces 6
+    title: Raid on the baggage
+    view: { center: [2.1410, 50.4545], size_km: [1.6, 1.1] }
+    body:
+      - "Behind the English, men of the country led by Ysembart d'Azincourt, Robinet de Bournonville and Rifflart de Plamasse, about 600 peasants and a few men-at-arms, come down from Azincourt on the baggage at Maisoncelle while its guards are busy. They carry off the king's treasure, a sword and a crown among it, and many horses."
+      - "The Gesta, whose author sat on a horse among the baggage, says they fell on it as soon as the battle began. The Burgundian chroniclers tell of it only as news reaching the king late in the fight."
+  - t: 1415-10-25T10:45   # chronology B16
+    title: Brabant
+    view: { center: [2.1445, 50.4620], size_km: [1.4, 1.0] }
+    body:
+      - "Antoine, Duke of Brabant, brother of the Duke of Burgundy, has ridden since four in the morning from Lens, ahead of his men and his banners. He borrows his chamberlain's armour, cuts a hole in a trumpet banner to wear as a coat of arms, and goes in on foot crying \"Brabant!\""
+      - "He is killed almost as soon as he is down, Le Fèvre says. A Brabant chronicler, Dynter, has him taken unrecognised and killed later among the prisoners."
+  - t: 1415-10-25T11:10   # chronology B17
+    title: The second battle
+    view: { center: [2.1425, 50.4610], size_km: [1.2, 0.85] }
+    body:
+      - "Over the heaps the English come to the second French battle, the king fighting in person among his men-at-arms. His brother Humphrey of Gloucester falls wounded and Henry stands over him until he can be carried back. One of eighteen squires sworn to reach the king strikes a fleuron from his crown; all eighteen are killed."
+      - "The main battle defends itself feebly. The Duke of Alençon leaves it to throw himself into the fight and is killed, and so are the Duke of Bar and the Count of Nevers. Behind them most of the rearguard, still on horseback, rides away."
+  - t: 1415-10-25T12:00   # chronology B18
+    title: The French broken
+    view: { center: [2.1420, 50.4620], size_km: [1.8, 1.3] }
+    body:
+      - "After two or three hours the French front is pierced and crushed and the rest are in flight. The English begin to pull the heaps apart, separating the living from the dead, to keep the living for ransom."
+  - t: 1415-10-25T12:10   # chronology B19-B20
+    title: The alarm
+    view: { center: [2.1420, 50.4590], size_km: [2.0, 1.4] }
+    body:
+      - "Word reaches the king that the French are attacking from behind and have taken his baggage. At the same time the cry goes up that the French rearguard, fresh and in great numbers, is forming again to come on: Le Fèvre saw a great band of French, Bretons, Gascons and Poitevins marching in order with their standards."
+  - t: 1415-10-25T12:15   # chronology B20
+    title: The prisoners killed
+    view: { center: [2.1420, 50.4580], size_km: [1.4, 1.0] }
+    body:
+      - "Henry orders every man to kill his prisoner. Their captors refuse, for the ransoms; the king sends a gentleman with 200 archers to do it, and the French nobility is killed \"de froit sang\". Only the dukes of Orléans and Bourbon and a few great lords are spared."
+      - "Why the king gave the order is told in different ways: the raid on the baggage, the rearguard forming again, a body at the end of the vanguard drawing back. How many died is not known; Keegan thinks relatively few."
+  - t: 1415-10-25T12:25   # chronology B21
+    title: Marle's charge
+    view: { center: [2.1415, 50.4620], size_km: [1.6, 1.1] }
+    body:
+      - "The counts of Marle and Fauquembergues, with some 600 men-at-arms they have held back with great difficulty, ride very bravely into the English, and are all killed or taken at once. That is Monstrelet's account; Le Fèvre and Waurin have the band flee as soon as it sees the English ready, and Livius has Henry's heralds tell it to fight or go."
+  - t: 1415-10-25T12:40   # chronology B22; forces 5
+    title: The end of the fighting
+    view: { center: [2.1420, 50.4610], size_km: [2.0, 1.4] }
+    body:
+      - "The killing of the prisoners stops when the king sees the French are fleeing, not coming on. Henry thanks God for the victory."
+      - "Perhaps 6,000 French lie dead, among them the Constable, three dukes, the Admiral and much of the nobility of northern France; some 1,500 are prisoners. The English have lost the Duke of York, the Earl of Suffolk and between about a hundred and a few hundred more."
+    facts:
+      - [French, "about 6,000 dead (modern), 700-2,200 prisoners"]
+      - [English, "York, Suffolk and about 100-600 more"]
+  - t: 1415-10-25T13:30   # chronology B23
+    title: "\"The battle of Azincourt\""
+    view: { center: [2.1405, 50.4605], size_km: [1.8, 1.3] }
+    body:
+      - "While his men strip the dead, the king rides round the field and calls Montjoie, king of arms of France, and the heralds. \"We have not made this slaughter, but God almighty,\" he says. To whom does the victory belong? To the King of England, Montjoie answers. What is the castle near by called? Azincourt. \"Then this shall be called the battle of Azincourt, now and for ever.\""
+      - "Under the dead the archers find men still alive. The Duke of Orléans is pulled out unhurt; Arthur de Richemont, wounded, is known by his bloodied coat of arms."
+  - t: 1415-10-25T16:20   # chronology B24
+    title: Back to Maisoncelle
+    view: { center: [2.1440, 50.4545], size_km: [2.4, 1.7] }
+    body:
+      - "After more than four hours on the field, as it begins to rain again and evening comes on, Henry goes back to Maisoncelle. The archers carry off the armour of the dead by the horse-load, and the wounded and the bodies of York and Suffolk are brought in."
+  - t: 1415-10-25T17:30   # chronology B25-B26
+    title: The night
+    view: { center: [2.1440, 50.4545], size_km: [2.4, 1.7] }
+    body:
+      - "At supper the captive French princes serve the king. It is cried that no man is to take more armour than he needs, for the English are not yet out of the King of France's danger; the rest is heaped in a barn and burned, with the English dead. York's and Suffolk's bodies are boiled so their bones can be taken home. Wounded Frenchmen crawl in the dark to a wood near the field and many die there."
+      - "Next morning the English march out across the field, past the stripped dead, killing or taking those still alive, and on towards Calais."
+
+weather:
+  text: "Rain fell almost all night before the battle and again in the late afternoon (Gesta, Le Fèvre, Waurin); no source mentions the sun on the 25th. How much of it got through the cloud is an estimate. The light is worked out from the sun on the Julian date (3 November by the Gregorian calendar): sunrise 06:54, sunset 16:34, local mean time, with a half moon high in the south at dawn and none in the evening (time-of-day.md 4, 6)."
+  source: "research/notes/time-of-day.md"
+  sun: [{ t: 1415-10-25T05:30, amount: 0.3 }, { t: 1415-10-25T09:00, amount: 0.5 }, { t: 1415-10-25T13:30, amount: 0.4 }, { t: 1415-10-25T15:30, amount: 0.1 }]
+  fires:
+    - { name: "Priory barn at Azincourt", at: [2.1265, 50.4640], radius_m: 25, from: 1415-10-25T09:05, until: 1415-10-25T09:50, text: "English riders burn a barn and house of the priory of St George of Hesdin at Azincourt to frighten the French: Monstrelet only (iii. 105). Where it stood is not known." }
+    - { name: "Barn at Maisoncelle", at: [2.1452, 50.4497], radius_m: 25, from: 1415-10-25T17:30, until: 1415-10-25T18:30, text: "The armour the English cannot carry is heaped in a barn and burned (Le Fèvre i. 260), with the English dead (Waurin ii. 215-216). Its place in the village is not known." }
+
+notes:
+  - "Times are local mean time on Friday 25 October 1415 (Julian). The sources give few hours: dawn for the French drawing up, \"prime\" for the English line, between nine and ten for the opening, two or three hours of fighting, four hours on the field before evening. The clock between is fitted to them and to the sun (research/notes/time-of-day.md 8)."
+  - "The field is the traditional one, the plateau between Azincourt, Tramecourt and Maisoncelle: the only placement that fits every written source together (two little woods, one at Azincourt and one at Tramecourt, the English lodging at Maisoncelle, the Calais road through the field). Tim Sutherland's surveys found few medieval finds there and suggest the fighting lay further west, in the valley of le Morival; others agree. No archaeology yet settles it (topography.md 1)."
+  - "The woods of 1415 are estimated from the closes and woods of the 1820s-60s (Carte d'état-major) and Cassini, larger where the sources need wood on both flanks; how wide the gap between them was is not known. The English lines, the advance of about 400 yards (Oman) and the French lines follow the moderns' accounts; every line could be 300 m off."
+  - "Numbers are disputed. English: about 8,500 from the pay records (Curry, Mortimer), or about 6,000 (the Gesta; Barker, Sumption, Rogers). French: about 10,000 men-at-arms (the Berry herald, followed by most moderns) with 4,000-5,000 archers and crossbowmen and a mounted rearguard largely of armed varlets; the chroniclers' tens of thousands are not used. World at War's \"perhaps 6,000-9,000\" English agrees."
+  - "The English archers are drawn in two wings and two wedges where the battles meet (the Gesta's \"cunei\"); some writers have only the wings, others six wedges. Which side of the French vanguard the Orléans and Bourbon banners stood on is not known. The sources disagree on when the baggage was raided (the Gesta: at the start; the Burgundians: late), on why the prisoners were killed, and on whether Marle's last charge happened; the text says so where it matters."
+  - "The near-contemporary accounts are the Gesta Henrici Quinti (by a chaplain with the baggage), Jean Le Fèvre de Saint-Remy (with the English) and Jean de Waurin (with the French), Monstrelet, the Religieux de Saint-Denis, Titus Livius and the Pseudo-Elmham (both with Gloucester's story), the Brut and Edmond de Dynter. What each says, marked attested or modern, is in research/notes/."
+  - "The ground is estimated: IGN's RGE ALTI bare-earth model smoothed over 40 m, relief ×3. No streams cross the plateau; the mud of 1415 was rain on freshly ploughed loam. The villages are drawn small at their churches; the hamlet of La Gacogne, the Calvaire and the monuments are later and are left out."
+
+sources:
+  - { title: "Henrici Quinti Angliae Regis Gesta, ed. B. Williams (1850)", url: "https://archive.org/details/henriciquintian00willgoog" }
+  - { title: "Jean Le Fèvre de Saint-Remy, Chronique, ed. F. Morand, vol. 1 (1876)", url: "https://archive.org/details/chroniquedejeanf01lefuoft" }
+  - { title: "Enguerrand de Monstrelet, Chronique, ed. L. Douët-d'Arcq, vol. 3 (1859)", url: "https://archive.org/details/lachroniquedengu03mons" }
+  - { title: "Jean de Waurin, A Collection of the Chronicles and Ancient Histories of Great Britain, tr. W. and E. Hardy, vol. 2 (1887)", url: "https://archive.org/details/collectionofchro0000john_q2h4" }
+  - { title: "Chronique du Religieux de Saint-Denys, ed. L. Bellaguet, vol. 5 (1844)", url: "https://archive.org/details/chroniquedurelig05dionuoft" }
+  - { title: "N. H. Nicolas, History of the Battle of Agincourt (1833)", url: "https://archive.org/details/historyofbattleo00nico" }
+  - { title: "J. H. Wylie and W. T. Waugh, The Reign of Henry the Fifth, vol. 2 (1919)", url: "https://archive.org/details/reignofhenryfift02wyliuoft" }
+  - { title: "Battle of Agincourt (Wikipedia)", url: "https://en.wikipedia.org/wiki/Battle_of_Agincourt" }
+  - { title: "Bataille d'Azincourt (Wikipédia)", url: "https://fr.wikipedia.org/wiki/Bataille_d%27Azincourt" }
+  - { title: "T. Sutherland, Agincourt Battlefield Archaeology Project", url: "https://tls509.wixsite.com/archaeologyagincourt" }
+  - { title: "IGN Géoplateforme: RGE ALTI, Carte d'état-major, Cassini (Licence Ouverte Etalab 2.0)", url: "https://geoservices.ign.fr/" }
+  - { title: "OpenStreetMap (ODbL)", url: "https://www.openstreetmap.org/" }
