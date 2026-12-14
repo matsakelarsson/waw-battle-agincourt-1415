@@ -91,4 +91,4 @@ none). The rest is in `BATTLES.md`.
 
 ## Licence
 
-GPL-3.0, as World at War.
+GPL-3.0, as World at War, with the attribution terms in NOTICE.md.
